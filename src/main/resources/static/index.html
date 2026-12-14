@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Period claims</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1><a href="#">Period claims</a></h1>
+    <nav><a href="#">Search</a> <a href="#sources">Sources</a></nav>
+  </header>
+  <main>
+    <section id="search">
+      <form id="filter">
+        <label>Source <select name="source"><option value="">all</option></select></label>
+        <label>Type <select name="type"><option value="">all</option></select></label>
+        <label>Name contains <input name="name" size="18"></label>
+        <label>Period from <input name="minPeriod" type="number" min="0" step="any"></label>
+        <label>to <input name="maxPeriod" type="number" min="0" step="any"> days</label>
+        <button>Search</button>
+      </form>
+      <form id="cone">
+        <label>RA <input name="ra" type="number" min="0" max="359.999999" step="any" required>°</label>
+        <label>Dec <input name="dec" type="number" min="-90" max="90" step="any" required>°</label>
+        <label>Radius <input name="radius" type="number" min="0.1" max="3600" step="any" value="60" required>″</label>
+        <button>Show surroundings</button>
+      </form>
+      <p id="total" role="status"></p>
+      <div class="scroll"><table id="rows"></table></div>
+      <p id="pages"><button type="button" id="previous">Previous</button> <button type="button" id="next">Next</button></p>
+    </section>
+    <section id="place" hidden></section>
+    <section id="sources" hidden></section>
+  </main>
+</body>
+</html>

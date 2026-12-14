@@ -1,0 +1,14 @@
+-- Queries behind data/gaia-dr4.csv, for https://gea.esac.esa.int/archive/ (output format CSV).
+-- gaia_eclipsing.csv
+SELECT g.source_id, g.ra, g.dec, v.sample_classification, v.frequency
+FROM gaiadr4.vari_eclipsing_binary v JOIN gaiadr4.gaia_source g ON g.source_id = v.source_id
+WHERE g.ra >= 240 AND g.ra < 255 AND g.dec >= 30 AND g.dec < 50
+
+-- gaia_rrlyrae.csv: the same with gaiadr4.vari_rrlyrae and
+--   v.best_classification, v.pf, v.p1_o
+-- gaia_rotation.csv: the same with gaiadr4.vari_rotation_modulation and
+--   v.best_rotation_period, v.best_rotation_period_fap
+-- gaia_short_timescale.csv: the same with gaiadr4.vari_short_timescale and
+--   v.frequency, v.amplitude_estimate
+-- gaia_long_period.csv: the same with gaiadr4.vari_long_period_variable and
+--   v.model_phot_frequency, v.score_lpv

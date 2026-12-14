@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ztf-periodic",
+    "title": "The Zwicky Transient Facility Catalog of Periodic Variable Stars",
+    "label": "Chen 2020 (ZTF)",
+    "citation": "X. Chen et al. 2020, ApJS 249, 18, table 2",
+    "url": "https://doi.org/10.5281/zenodo.3886372",
+    "license": "CC BY 4.0",
+    "file": "ztf-periodic.txt",
+    "columns": {
+      "name": "1-22", "ra": "31-39", "dec": "41-49", "type": "204-211",
+      "periods": { "adopted": "51-62", "g filter": "104-115", "r filter": "117-129" }
+    }
+  },
+  {
+    "id": "ztf-scope",
+    "title": "SCoPe: ZTF source classification project, predictions v1.1.5",
+    "label": "SCoPe (ZTF)",
+    "citation": "B. F. Healy et al. 2024, ApJS 272, 14; M. W. Coughlin et al. 2021, MNRAS 505, 2954",
+    "url": "https://doi.org/10.5281/zenodo.14155156",
+    "license": "CC BY 4.0",
+    "file": "ztf-scope.csv",
+    "columns": {
+      "name": "_id", "ra": "ra", "dec": "dec",
+      "periods": { "light curve": "period" }
+    }
+  },
+  {
+    "id": "gaia-dr4",
+    "title": "Gaia Data Release 4, variability tables",
+    "label": "Gaia DR4",
+    "citation": "ESA/Gaia/DPAC, Gaia Data Release 4",
+    "url": "https://gea.esac.esa.int/archive/",
+    "license": "CC BY-NC 3.0 IGO",
+    "file": "gaia-dr4.csv",
+    "columns": {
+      "name": "source_id", "ra": "ra", "dec": "dec", "type": "label",
+      "periods": {
+        "RR Lyrae, fundamental": "rr_fundamental_period",
+        "RR Lyrae, first overtone": "rr_first_overtone_period",
+        "rotation": "rotation_period"
+      },
+      "frequencies": {
+        "eclipsing binary": "eclipsing_frequency",
+        "short timescale": "short_timescale_frequency",
+        "long period": "long_period_frequency"
+      }
+    }
+  }
+]

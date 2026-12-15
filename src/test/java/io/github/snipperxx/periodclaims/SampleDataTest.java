@@ -26,6 +26,7 @@ class SampleDataTest {
     void everySourceIsImportedWithItsLicence() throws Exception {
         mvc.perform(get("/api/sources")).andExpect(status().isOk())
                 .andExpect(jsonPath("$[?(@.id == 'ztf-periodic')].rows").value(2147))
+                .andExpect(jsonPath("$[?(@.id == 'atlas-var')].rows").value(1213))
                 .andExpect(jsonPath("$[?(@.id == 'gaia-dr4')].license").value("CC BY-NC 3.0 IGO"));
     }
 

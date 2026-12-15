@@ -6,6 +6,7 @@ DOWNLOADS must hold
   Table2.txt.zip                         https://doi.org/10.5281/zenodo.3886372
   17_16_prediction_xgb_dnn_fields.zip    https://doi.org/10.5281/zenodo.14155156
   gaia_*.csv                             results of the queries in tools/gaia_dr4.adql
+data/atlas-var.csv is made by tools/atlas_var.py.
 Lines and values stay as published. The script only selects lines and, for wide tables, columns.
 """
 import csv

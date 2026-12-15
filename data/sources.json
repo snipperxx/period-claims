@@ -8,8 +8,15 @@
     "license": "CC BY 4.0",
     "file": "ztf-periodic.txt",
     "columns": {
-      "name": "1-22", "ra": "31-39", "dec": "41-49", "type": "204-211",
-      "periods": { "adopted": "51-62", "g filter": "104-115", "r filter": "117-129" }
+      "name": "1-22",
+      "ra": "31-39",
+      "dec": "41-49",
+      "type": "204-211",
+      "periods": {
+        "adopted": "51-62",
+        "g filter": "104-115",
+        "r filter": "117-129"
+      }
     }
   },
   {
@@ -21,8 +28,12 @@
     "license": "CC BY 4.0",
     "file": "ztf-scope.csv",
     "columns": {
-      "name": "_id", "ra": "ra", "dec": "dec",
-      "periods": { "light curve": "period" }
+      "name": "_id",
+      "ra": "ra",
+      "dec": "dec",
+      "periods": {
+        "light curve": "period"
+      }
     }
   },
   {
@@ -34,7 +45,10 @@
     "license": "CC BY-NC 3.0 IGO",
     "file": "gaia-dr4.csv",
     "columns": {
-      "name": "source_id", "ra": "ra", "dec": "dec", "type": "label",
+      "name": "source_id",
+      "ra": "ra",
+      "dec": "dec",
+      "type": "label",
       "periods": {
         "RR Lyrae, fundamental": "rr_fundamental_period",
         "RR Lyrae, first overtone": "rr_first_overtone_period",
@@ -44,6 +58,26 @@
         "eclipsing binary": "eclipsing_frequency",
         "short timescale": "short_timescale_frequency",
         "long period": "long_period_frequency"
+      }
+    }
+  },
+  {
+    "id": "atlas-var",
+    "title": "Variable stars from the ATLAS survey, first data release",
+    "label": "ATLAS-VAR",
+    "citation": "A. N. Heinze et al. 2018, AJ 156, 241",
+    "url": "https://doi.org/10.17909/T9H98D",
+    "license": "CC BY 4.0",
+    "file": "atlas-var.csv",
+    "columns": {
+      "name": "ATO_ID",
+      "ra": "ra",
+      "dec": "dec",
+      "type": "CLASS",
+      "periods": {
+        "short-period fit": "fp_period",
+        "long-period fit": "fp_lngfitper",
+        "Lomb-Scargle": "fp_LSperiod"
       }
     }
   }
